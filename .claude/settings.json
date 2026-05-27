@@ -1,0 +1,49 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" http://127.0.0.1:8080/index.html)",
+      "Bash(taskkill //F //IM node.exe)",
+      "Bash(python3 -m http.server 8080)",
+      "Bash(git init *)",
+      "Bash(cat > *)",
+      "Bash(ssh -T -o StrictHostKeyChecking=no git@github.com)",
+      "Read(//f/AI/**)",
+      "Bash(npx create-next-app@latest pbz-next --typescript --tailwind --eslint --app --src-dir --import-alias \"@/*\" --no-turbopack)",
+      "Bash(mv index.html _old_index.html)",
+      "Bash(mv server.js _old_server.js)",
+      "Bash(mv package.json _old_package.json)",
+      "Bash(cp -r \"f:/AI/pbz-next/\"* .)",
+      "Bash(cp -r \"f:/AI/pbz-next/\".* .)",
+      "Bash(rm -f _old_index.html _old_server.js _old_package.json soul-hero.jpg)",
+      "Bash(rm -rf \"f:/AI/pbz-next\")",
+      "Bash(npm view *)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" http://localhost:3000/)",
+      "Bash(curl -s http://localhost:3000/)",
+      "Bash(taskkill //F //IM \"node.exe\")",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\\\\n\" http://localhost:3000/)",
+      "Bash(curl -s \"http://localhost:3000/?t=$\\(date +%s\\)\")",
+      "Bash(cmd //c \"rmdir /s /q \\\\\"f:\\\\AI\\\\web 2.0showing\\\\DeepChat\\\\\"\")",
+      "Bash(powershell -Command \"Remove-Item -Path 'f:\\\\AI\\\\web 2.0showing\\\\DeepChat' -Recurse -Force -ErrorAction SilentlyContinue\")",
+      "Bash(curl -s \"http://localhost:3000/?t=2\")",
+      "Bash(powershell -Command \"[System.IO.File]::Delete\\('f:\\\\AI\\\\web 2.0showing\\\\DeepChat\\\\resources\\\\app.asar'\\)\")",
+      "Bash(cmd //c \"rd /s /q \\\\\"f:\\\\AI\\\\web 2.0showing\\\\DeepChat\\\\\"\")",
+      "WebFetch(domain:pbz.s-game.cn)",
+      "Bash(curl -sL -o \"f:/AI/web 2.0showing/public/weapons/combat-01.jpg\" \"https://pbz.s-game.cn/image/main.jpg\")",
+      "WebFetch(domain:www.gematsu.com)",
+      "Bash(curl -sL -o \"f:/AI/web 2.0showing/public/weapons/combat-02.jpg\" \"https://phantom-blade.fandom.com/wiki/Phantom_Blade_Zero?file=Phantom_Blade_Zero_Gameplay_Trailer_-_SGF2024\")",
+      "Bash(curl -sL -o \"f:/AI/web 2.0showing/public/weapons/trailer-snake.jpg\" \"https://img.youtube.com/vi/HkE8miqFJAc/maxresdefault.jpg\")",
+      "Bash(curl -sL -o \"f:/AI/web 2.0showing/public/weapons/trailer-sgf.jpg\" \"https://img.youtube.com/vi/9P3bzuMmDfM/maxresdefault.jpg\")",
+      "Bash(curl -sL --connect-timeout 10 --max-time 30 -o \"f:/AI/web 2.0showing/public/weapons/weapon-showcase.jpg\" \"https://i0.hdslb.com/bfs/archive/1a2b3c4d5e6f7g8h9i0j1k2l3m4n5o6p7q8r9s0t.jpg\")",
+      "Bash(curl -sL --connect-timeout 10 --max-time 30 -o \"f:/AI/web 2.0showing/public/weapons/snake-dual.jpg\" \"https://assetsio.gnwcdn.com/phantom-blade-zero-year-of-the-snake-dual-swords.jpg\")",
+      "Bash(curl -sL --connect-timeout 10 --max-time 30 -o \"f:/AI/web 2.0showing/public/weapons/boss-fight.jpg\" \"https://images.pushsquare.com/screenshots/136208/large.jpg\")",
+      "Bash(rm -f \"f:/AI/web 2.0showing/public/weapons/\"*.jpg && ls \"f:/AI/web 2.0showing/public/weapons/\")",
+      "Bash(curl -s \"http://localhost:3000/?t=3\")",
+      "Bash(curl -sL --connect-timeout 15 --max-time 60 -o \"f:/AI/web 2.0showing/public/wukong/hero.jpg\" \"https://heishenhua.com/images/home/bg.jpg\")"
+    ],
+    "additionalDirectories": [
+      "F:\\AI\\web 1.0resume",
+      "f:\\AI\\web 2.0showing",
+      "f:\\AI\\web 2.0showing\\public\\weapons"
+    ]
+  }
+}
