@@ -47,7 +47,10 @@ export default function Nav() {
           <a key={i.href} href={i.href} className={`text-[0.85vw] max-sm:text-[11px] tracking-[0.15em] no-underline transition-all duration-400 ${active === i.href.slice(1) ? "text-white [text-shadow:0_0_12px_rgba(255,255,255,0.5)]" : "text-white/40 hover:text-white hover:[text-shadow:0_0_12px_rgba(255,255,255,0.5)]"}`}>{i.label}</a>
         ))}
       </div>
-      <span className="text-white/50 text-[0.85vw] max-sm:text-[11px] tracking-[0.2em] font-['Cinzel',serif] pointer-events-auto">BLACK MYTH · WUKONG</span>
+      <div className="flex items-center gap-[2vw] max-sm:gap-3 pointer-events-auto">
+        <a href="https://www.heishenhua.com" target="_blank" rel="noopener noreferrer" className="text-white/25 text-[0.78vw] max-sm:text-[10px] tracking-[0.15em] font-['Cinzel',serif] no-underline hover:text-[#c4953a] transition-colors duration-300">官网 ↗</a>
+        <span className="text-white/50 text-[0.85vw] max-sm:text-[11px] tracking-[0.2em] font-['Cinzel',serif]">BLACK MYTH · WUKONG</span>
+      </div>
     </nav>
   );
 }

@@ -1,3 +1,5 @@
+import Section from "@/components/shared/Section";
+
 const CHAPTERS = [
   { num: "壹", title: "火照黑云", region: "黑风山", boss: "黑熊精", root: "眼看喜", en: "Black Wind Mountain" },
   { num: "贰", title: "风起黄昏", region: "黄风岭", boss: "黄风大圣", root: "耳听怒", en: "Yellow Wind Ridge" },
@@ -9,10 +11,7 @@ const CHAPTERS = [
 
 export default function Lore() {
   return (
-    <section id="lore" className="page-section bg-[#0a0a0a]">
-      <div className="absolute inset-0 z-0 bg-[radial-gradient(ellipse_at_80%_50%,rgba(196,149,58,0.04)_0%,transparent_60%)]" />
-      <div className="absolute inset-0 z-[1] opacity-[0.03]"><img src="/wukong/画卷.png" alt="" className="w-full h-full object-cover" /></div>
-      <div className="max-w-[1200px] w-full relative z-[2] mx-auto">
+    <Section id="lore" maxWidth="1200" gradient="ellipse_at_80%_50%,rgba(196,149,58,0.04)_0%,transparent_60%">
         <p className="font-['Cinzel',serif] text-[clamp(9px,0.75vw,12px)] tracking-[0.4em] text-[#c4953a]/70 mb-[1.5vw] uppercase reveal">Journey</p>
         <h2 className="text-[clamp(2rem,3.5vw,3.5rem)] font-bold text-white/85 tracking-[0.04em] leading-[1.2] mb-[0.6vw] reveal">天命<span className="text-[#c4953a]">之路</span></h2>
         <p className="text-[clamp(0.8rem,0.9vw,0.95rem)] text-white/25 leading-[1.8] mb-[clamp(30px,4vw,50px)] reveal max-w-[600px]">
@@ -57,7 +56,6 @@ export default function Lore() {
         <p className="text-center text-white/06 text-[clamp(0.7rem,0.8vw,0.85rem)] font-['Cinzel',serif] tracking-[0.2em] mt-[clamp(30px,4vw,50px)] reveal italic">
           「 敢问路在何方 · 路在脚下 」
         </p>
-      </div>
-    </section>
+    </Section>
   );
 }

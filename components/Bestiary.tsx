@@ -1,29 +1,19 @@
 "use client";
 
 import { useState, useMemo } from "react";
+import Section from "@/components/shared/Section";
+import type { BestiaryItem } from "@/lib/types";
 import data from "@/data/wukong-bestiary.json";
 
-interface Item {
-  id: number;
-  name: string;
-  type: string;
-  chapter: string;
-  image: string;
-  description: string;
-  yingShenTu: string;
-  achievement: string;
-  achievementDesc: string;
-}
-
-const items = data.items as Item[];
+const items = data.items as BestiaryItem[];
 
 const TYPE_ORDER = ["妖王", "头目", "人物", "小妖"];
 const TYPE_LABELS: Record<string, string> = { 妖王: "妖王", 头目: "头目", 人物: "人物", 小妖: "小妖" };
 
 // Group items by chapter then type
 function groupItems() {
-  const chapters: { chapter: string; types: { type: string; items: Item[] }[] }[] = [];
-  const chapterMap = new Map<string, { type: string; items: Item[] }[]>();
+  const chapters: { chapter: string; types: { type: string; items: BestiaryItem[] }[] }[] = [];
+  const chapterMap = new Map<string, { type: string; items: BestiaryItem[] }[]>();
 
   for (const item of items) {
     if (!chapterMap.has(item.chapter)) {
@@ -74,13 +64,7 @@ export default function Bestiary() {
   const lore = current?.yingShenTu ? parseYingShenTu(current.yingShenTu) : { poem: "", story: "" };
 
   return (
-    <section id="bestiary" className="page-section bg-[#0a0a0a]">
-      <div className="absolute inset-0 z-0 bg-[radial-gradient(ellipse_at_50%_100%,rgba(196,149,58,0.05)_0%,transparent_60%)]" />
-      {/* Scroll painting background */}
-      <div className="absolute inset-0 z-[1] opacity-[0.035]">
-        <img src="/wukong/画卷.png" alt="" className="w-full h-full object-cover" />
-      </div>
-      <div className="max-w-[1300px] w-full relative z-[2] mx-auto">
+    <Section id="bestiary" gradient="ellipse_at_50%_100%,rgba(196,149,58,0.05)_0%,transparent_60%">
         <p className="font-['Cinzel',serif] text-[clamp(9px,0.75vw,12px)] tracking-[0.4em] text-[#c4953a]/70 mb-[1.5vw] uppercase reveal">Compendium</p>
         <h2 className="text-[clamp(2rem,3.5vw,3.5rem)] font-bold text-white/85 tracking-[0.04em] leading-[1.2] reveal">影神<span className="text-[#c4953a]">图</span></h2>
         <p className="text-[clamp(0.75rem,0.85vw,0.9rem)] text-white/20 mt-[0.8vw] reveal">六章西游路 · 妖王 26 · 头目 55 · 人物 32 · 小妖 90 · 共 203 位</p>
@@ -202,7 +186,6 @@ export default function Bestiary() {
             )}
           </div>
         </div>
-      </div>
-    </section>
+    </Section>
   );
 }
